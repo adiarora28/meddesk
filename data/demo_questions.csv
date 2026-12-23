@@ -1,0 +1,9 @@
+question,ward,urgency,answer
+Can amoxicillin capsules be opened and mixed with food for a patient who cannot swallow?,5B,routine,[Demo verified answer: replace with a pharmacist-checked text before any real use.]
+How should an opened insulin pen be stored on the ward?,3A,routine,[Demo verified answer: replace with a pharmacist-checked text before any real use.]
+Can a modified-release tablet be crushed for a feeding tube?,ICU,soon,[Demo verified answer: replace with a pharmacist-checked text before any real use.]
+What should we do if a dose of an anticoagulant was missed this morning?,4C,urgent,[Demo verified answer: replace with a pharmacist-checked text before any real use.]
+Can this antibiotic infusion be given through the same line as a potassium infusion?,ICU,soon,[Demo verified answer: replace with a pharmacist-checked text before any real use.]
+How long is a reconstituted antibiotic vial stable in the fridge?,2B,routine,[Demo verified answer: replace with a pharmacist-checked text before any real use.]
+Is grapefruit juice a problem with a statin the patient takes?,5B,routine,[Demo verified answer: replace with a pharmacist-checked text before any real use.]
+Which common painkillers should be avoided in a patient with kidney disease?,4C,soon,[Demo verified answer: replace with a pharmacist-checked text before any real use.]
