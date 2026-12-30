@@ -4,7 +4,7 @@ MedDesk answers hospital nurses' and doctors' routine medicine questions straigh
 
 DSA 1 · EPITA Action Learning · Sai Akhil Singade, Aditya Arora, Shivam Vivek Rai
 
-**Live app:** _add the Streamlit Cloud URL here_
+**Live app:** https://meddesk.streamlit.app/
 
 ## How it works
 
