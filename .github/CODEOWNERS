@@ -1,0 +1,23 @@
+# Each pull request asks the owner of the files it changes for a review.
+# Replace AKHIL_GH and SHIVAM_GH with their GitHub usernames.
+
+# shared contract: everyone
+/meddesk/schema.py          @adiarora28 @saiakhilsingade @ShivamRai0816
+/meddesk/db.py              @adiarora28 @saiakhilsingade @ShivamRai0816
+
+# Akhil: answer engine, model, A1, nurse page
+/meddesk/llm.py             @saiakhilsingade
+/meddesk/engine.py          @saiakhilsingade
+/meddesk/reuse.py           @saiakhilsingade
+/pages/1_Ask.py             @saiakhilsingade
+
+# Aditya: topic guard, routing, A2, deployment
+/meddesk/guard.py           @adiarora28
+/meddesk/workflow.py        @adiarora28
+/meddesk/alerts.py          @adiarora28
+/.github/                   @adiarora28
+
+# Shivam: review queue, A3
+/meddesk/review.py          @ShivamRai0816
+/meddesk/calibration.py     @ShivamRai0816
+/pages/2_Queue.py           @ShivamRai0816
